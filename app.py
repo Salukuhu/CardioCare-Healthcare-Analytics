@@ -1306,6 +1306,12 @@ st.markdown("""
         Designed & Developed by Saloni Behera
     </span>
     <br><br>
+    <a href="https://github.com/Salukuhu/CardioCare-Healthcare-Analytics"
+       target="_blank"
+       style="color:#d7c66b; text-decoration:none;">
+        ✧ View Project on GitHub
+    </a>
+    <br><br>
     Academic prototype · Not intended for clinical diagnosis
 </div>
 """, unsafe_allow_html=True)
