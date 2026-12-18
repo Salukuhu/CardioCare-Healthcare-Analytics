@@ -13,12 +13,15 @@
 
 ## 📊 Dataset
 
-This project uses the Cleveland Heart Disease dataset from the UCI Machine Learning Repository.
+**Dataset:** Heart Disease Dataset
 
-- **Source:** [UCI Heart Disease Dataset](https://archive.ics.uci.edu/dataset/45/heart+disease)
-- **License:** CC BY 4.0
+**Source:** [kb22/Heart-Disease-Prediction](https://github.com/kb22/Heart-Disease-Prediction)
 
-The dataset is excluded from this repository. Download the dataset and place the prepared `heart.csv` file inside the `data/` folder before running the application.
+**Original dataset family:** UCI Heart Disease / Cleveland dataset.
+
+The dataset is used for educational and machine learning purposes in the CardioCare project.
+
+The dataset was obtained from the above GitHub repository. Please refer to the original repository and UCI dataset documentation for provenance and licensing information.
 
 ## 🧠 Machine Learning
 
