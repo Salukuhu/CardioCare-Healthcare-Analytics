@@ -22,7 +22,14 @@
 
 \- \*\*Model Performance:\*\* View available model evaluation metrics.
 
+## Dataset
 
+This project uses the Heart Disease dataset from the UCI Machine Learning Repository.
+
+- Source: [UCI Heart Disease Dataset](https://archive.ics.uci.edu/dataset/45/heart+disease)
+- Dataset: Cleveland Heart Disease subset
+- Original dataset citation: Janosi et al. (1989)
+- License: CC BY 4.0
 
 \## 🧠 Machine Learning
 
@@ -122,8 +129,7 @@ CardioCare/
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
-
+git clone [https://github.com/Salukuhu/CardioCare-Healthcare-Analytics]
 ```
 
 
