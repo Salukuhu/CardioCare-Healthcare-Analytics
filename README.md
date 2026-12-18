@@ -57,12 +57,38 @@ CardioCare/
 │   └── random_forest.pkl
 │
 ├── notebooks/
-│   └── 01_dataset_exploration.ipynb
+│  ──  01_dataset_exploration.ipynb
 │
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+|
+|── dashboards/
+|   |──── cardiocare-dashboard.png
+|   |──── cardiocare-patient-analysis.png
+|   |──── cardiocare-insights.png
+|   |──── cardiocare-model-performance.png
+|   |──── cardiocare-about-cardiocare.png
+|
 ```
+## 📸 Application Preview
+
+Explore the five main pages of CardioCare:
+
+### 1. Dashboard
+![CardioCare Dashboard](dashboard/cardiocare-dashboard.png)
+
+### 2. Patient Analysis
+![Patient Analysis](dashboard/cardiocare-patient-analysis.png)
+
+### 3. Insights
+![Data Insights](dashboard/cardiocare-insights.png)
+
+### 4. Model Performance
+![Model Performance](dashboard/cardiocare-model-performance.png)
+
+### 5. About CardioCare
+![About CardioCare](dashboard/cardiocare-about-cardiocare.png)
 
 ## ⚙️ Installation & Setup
 
