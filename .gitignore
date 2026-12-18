@@ -1,0 +1,22 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Secrets and credentials
+.env
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+**/.ipynb_checkpoints/
+data/heart.csv
