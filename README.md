@@ -76,19 +76,19 @@ CardioCare/
 Explore the five main pages of CardioCare:
 
 ### 1. Dashboard
-![CardioCare Dashboard](dashboard/cardiocare-dashboard.png)
+![CardioCare Dashboard](cardiocare-dashboard.png)
 
 ### 2. Patient Analysis
-![Patient Analysis](dashboard/cardiocare-patient-analysis.png)
+![Patient Analysis](cardiocare-patient-analysis.png)
 
 ### 3. Insights
-![Data Insights](dashboard/cardiocare-insights.png)
+![Data Insights](cardiocare-insights.png)
 
 ### 4. Model Performance
-![Model Performance](dashboard/cardiocare-model-performance.png)
+![Model Performance](cardiocare-model-performance.png)
 
 ### 5. About CardioCare
-![About CardioCare](dashboard/cardiocare-about-cardiocare.png)
+![About CardioCare](cardiocare-about-cardiocare.png)
 
 ## ⚙️ Installation & Setup
 
